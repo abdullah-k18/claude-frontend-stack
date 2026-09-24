@@ -1,0 +1,33 @@
+{
+  "skills": [
+    [
+      "ui-ux-pro-max",
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max"
+    ],
+    [
+      "design-taste-frontend",
+      "https://github.com/Leonxlnx/taste-skill",
+      "npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend"
+    ],
+    [
+      "aceternity-ui",
+      "https://github.com/secondsky/claude-skills",
+      "npx skills add https://github.com/secondsky/claude-skills --skill aceternity-ui"
+    ],
+    [
+      "clerk-skills",
+      "https://github.com/clerk/skills",
+      "npx skills add clerk/skills"
+    ],
+    [
+      "advanced-web-animation",
+      "local",
+      "copy from skills/advanced-web-animation/SKILL.md"
+    ]
+  ],
+  "interactive": {
+    "motion_ai_kit": "npx motion-ai",
+    "watermelon_mcp": "claude mcp add --transport http watermelon-ui https://mcp.watermelon.sh/mcp"
+  }
+}
