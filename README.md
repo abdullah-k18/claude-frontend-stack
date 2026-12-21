@@ -5,7 +5,7 @@ My reproducible Claude Code setup for frontend, UI/UX, design systems, and advan
 ## What this gives Claude
 
 - Strong UI/UX and design-system guidance
-- Anti-generic frontend taste
+- Anti-generic frontend taste and cleanup of AI-looking UI
 - Brand/design guidance
 - Animated React components
 - Advanced animation orchestration
@@ -16,7 +16,11 @@ My reproducible Claude Code setup for frontend, UI/UX, design systems, and advan
 
 ### Design
 - ui-ux-pro-max
-- design-taste-frontend
+- design-taste-frontend (opt-in, see below)
+- [hallmark](https://github.com/Nutlope/hallmark): design rules for new pages
+- [unslop](https://github.com/heydamir/unslop): fixes AI-looking UI
+- [astryx](https://github.com/meta/astryx): Meta's design system (beta), skill plus CLI
+- design
 - brand
 - design-system
 - ui-styling
@@ -25,6 +29,8 @@ My reproducible Claude Code setup for frontend, UI/UX, design systems, and advan
 
 ### UI and animation
 - aceternity-ui
+- [hairline](https://github.com/lucasmarkes/hairline): `/hairline-create`, `/hairline-adopt`
+- [21st MCP](https://21st.dev/mcp) (formerly Magic MCP): component and animation search
 - Motion AI Kit
 - advanced-web-animation (custom)
 
@@ -47,7 +53,7 @@ My reproducible Claude Code setup for frontend, UI/UX, design systems, and advan
 
 ## New machine setup
 
-Install Node.js/npm and Claude Code first.
+Install Node.js (22.13 or later, needed by the Astryx CLI), npm, git and Claude Code first.
 
 Then:
 
@@ -57,6 +63,20 @@ cd claude-frontend-stack
 chmod +x install.sh update.sh backup.sh restore.sh scripts/verify.sh
 ./install.sh
 ```
+
+`design-taste-frontend` is skipped by default. One scanner on [skills.sh](https://skills.sh/Leonxlnx/taste-skill) rates it Critical Risk, and it adds a hook that runs its own script. To install it anyway:
+
+```bash
+INCLUDE_TASTE=1 ./install.sh
+```
+
+21st.dev needs a sign-in before Claude can use it. The installer offers this at the end; you can also run it any time:
+
+```bash
+claude mcp login 21st
+```
+
+On a machine without a browser, add `--no-browser`. Some 21st features use paid credits.
 
 Then run the interactive tools once if needed:
 
@@ -133,6 +153,8 @@ This repo does **not** store:
 - `~/.claude` or `~/.agents` contents
 
 It stores the reproducible installation instructions and our custom skill.
+
+The other skills are third-party and are installed from their latest version. Skills run with full agent permissions, so review them when they change.
 
 ## Resources
 

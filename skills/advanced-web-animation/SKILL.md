@@ -20,14 +20,27 @@ Use the simplest suitable layer.
 ## Design resources
 
 Use ui-ux-pro-max for design intelligence and design systems.
-Use design-taste-frontend to avoid generic/template visual design.
+Use design-taste-frontend, if installed, to avoid generic/template visual design.
 Use DesignPrompts.dev as a visual-aesthetic reference.
 Use Aceternity UI and Motion Primitives when an existing component genuinely fits.
 Use Watermelon UI when its MCP/component resources are available.
+Use hairline-create for new isometric line figures that react to the pointer, and hairline-adopt to turn an existing SVG into one.
+Use the 21st MCP to search for ready-made React/Tailwind components and animations.
 Use Animmaster Lib as an animation-pattern reference.
 Use img2threejs for specialized image-to-Three.js reconstruction.
 
 Do not blindly copy references. Adapt them to the actual brand and content.
+
+## Which design skill leads
+
+These overlap and can disagree. Pick one to set the direction.
+
+- New page or site: hallmark, if the user wants a distinctive look; otherwise design-taste-frontend if installed, or ui-ux-pro-max.
+- Existing UI that looks AI-generated: unslop. Use hallmark on existing designs only when the user names it.
+- Project that uses Astryx (`@astryxdesign/*`), or the user asks for it: astryx, and keep its components and tokens.
+- Palettes, type pairings, UX rules: ui-ux-pro-max, as reference.
+
+The project's existing design system wins over any of them.
 
 ## Before coding
 

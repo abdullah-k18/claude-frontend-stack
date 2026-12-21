@@ -3,22 +3,42 @@
     [
       "ui-ux-pro-max",
       "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max"
+      "npx skills add nextlevelbuilder/ui-ux-pro-max-skill -g -a claude-code --skill ui-ux-pro-max brand design design-system ui-styling banner-design slides"
     ],
     [
       "design-taste-frontend",
       "https://github.com/Leonxlnx/taste-skill",
-      "npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend"
+      "INCLUDE_TASTE=1 ./install.sh (opt-in)"
     ],
     [
       "aceternity-ui",
       "https://github.com/secondsky/claude-skills",
-      "npx skills add https://github.com/secondsky/claude-skills --skill aceternity-ui"
+      "npx skills add secondsky/claude-skills -g -a claude-code --skill aceternity-ui"
     ],
     [
       "clerk-skills",
       "https://github.com/clerk/skills",
-      "npx skills add clerk/skills"
+      "npx skills add clerk/skills -g -a claude-code --skill '*'"
+    ],
+    [
+      "astryx",
+      "https://github.com/meta/astryx",
+      "npx skills add meta/astryx -g -a claude-code --skill astryx"
+    ],
+    [
+      "hairline",
+      "https://github.com/lucasmarkes/hairline",
+      "npx skills add lucasmarkes/hairline -g -a claude-code --skill hairline-create hairline-adopt"
+    ],
+    [
+      "unslop",
+      "https://github.com/heydamir/unslop",
+      "npx skills add heydamir/unslop -g -a claude-code --skill unslop"
+    ],
+    [
+      "hallmark",
+      "https://github.com/Nutlope/hallmark",
+      "npx skills add Nutlope/hallmark -g -a claude-code --skill hallmark"
     ],
     [
       "advanced-web-animation",
@@ -29,5 +49,11 @@
   "interactive": {
     "motion_ai_kit": "npx motion-ai",
     "watermelon_mcp": "claude mcp add --transport http watermelon-ui https://mcp.watermelon.sh/mcp"
+  },
+  "cli": {
+    "astryx": "npm i -g @astryxdesign/cli"
+  },
+  "mcp": {
+    "21st": "claude mcp add --scope user --transport http 21st https://21st.dev/api/mcp"
   }
 }
